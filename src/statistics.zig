@@ -103,7 +103,7 @@ const Repository = struct {
 
 const Language = struct {
     name: []const u8,
-    size: u32,
+    size: u64,
     color: ?[]const u8 = null,
 
     pub fn deinit(self: @This(), allocator: std.mem.Allocator) void {
@@ -322,7 +322,7 @@ fn getReposByYear(
                         isPrivate: bool,
                         languages: ?struct {
                             edges: ?[]struct {
-                                size: u32,
+                                size: u64,
                                 node: struct {
                                     name: []const u8,
                                     color: ?[]const u8,
