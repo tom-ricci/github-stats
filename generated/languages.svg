@@ -595,7 +595,7 @@ div.ellipsis {
       fill-rule="evenodd" 
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
-  <span class="lang">Go</span>
+  <span class="lang">Go Template</span>
   <span class="percent">0.00%</span>
 </li>
 <li style="animation-delay: 3450ms;">
@@ -611,7 +611,7 @@ div.ellipsis {
       fill-rule="evenodd" 
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
-  <span class="lang">Go Template</span>
+  <span class="lang">Go</span>
   <span class="percent">0.00%</span>
 </li>
 <li style="animation-delay: 3600ms;">
