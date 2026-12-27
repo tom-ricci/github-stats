@@ -134,10 +134,10 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3d6ac9; 
-  width: 99.843%;
+  width: 99.840%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.076%;
+  width: 0.079%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.020%;
@@ -239,6 +239,9 @@ div.ellipsis {
   width: 0.000%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
+  width: 0.000%;
+" class="progress-item"></span><span style="
+  background-color: #c42727; 
   width: 0.000%;
 " class="progress-item"></span>
 </span>
@@ -820,6 +823,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Swift</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 5550ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #c42727;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Cap'n Proto</span>
   <span class="percent">0.00%</span>
 </li>
 
